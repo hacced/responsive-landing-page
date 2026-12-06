@@ -140,7 +140,7 @@ header::before {
     top: 100%;
     left: 0;
     right: 0;
-    background: url("/images/header-footer.png") center / cover no-repeat;
+    background: url("images/header-footer.png") center / cover no-repeat;
     height: 32px;
     z-index: -1;
 }
@@ -183,7 +183,7 @@ header::before {
     content: '';
     position: absolute;
     inset: 0;
-    background: url(/images/new.png) center /cover no-repeat;
+    background: url(images/new.png) center /cover no-repeat;
     z-index: -1;
 }
 
@@ -285,7 +285,7 @@ footer::before {
     top: 94%;
     left: 0;
     right: 0;
-    background: url("/images/header-footer.png") center / cover no-repeat;
+    background: url("images/header-footer.png") center / cover no-repeat;
     height: 32px;
     z-index: 1;
 }
