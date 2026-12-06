@@ -336,6 +336,7 @@ footer::before {
     .header-contain {
         flex-direction: row;
         justify-content: space-between;
+        padding: 0 20px;
     }
     .header-left img {
         max-width: 110px;
@@ -346,6 +347,9 @@ footer::before {
     }
     .header-right h3 {
         display: none;
+    }
+    .aboutus-title {
+        overflow-wrap: break-word;
     }
     .shop-now-left {
         padding: 20px 20px;
@@ -364,6 +368,7 @@ footer::before {
         width: 100%;
         height: auto;
         display: block;
+        padding: 0 20px;
     }
     .new-lauch h6 {
         overflow-wrap: break-word;
